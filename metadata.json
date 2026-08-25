@@ -1,0 +1,6 @@
+{
+  "name": "CampusNest",
+  "description": "Unified student utility platform for PG accommodation, Laundry services, and Tiffin subscriptions in India with AI Concierge, Lease Explainer, and simulated UPI/RuPay payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

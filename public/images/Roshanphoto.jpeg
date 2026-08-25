@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+    <defs>
+      <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#0f172a"/>
+        <stop offset="50%" stop-color="#1e293b"/>
+        <stop offset="100%" stop-color="#1e3a8a"/>
+      </linearGradient>
+      <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#3b82f6"/>
+        <stop offset="100%" stop-color="#1d4ed8"/>
+      </linearGradient>
+      <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+        <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.5"/>
+      </filter>
+    </defs>
+    
+    <!-- Background -->
+    <rect width="400" height="400" rx="32" fill="url(#bg)"/>
+    
+    <!-- College Lanyard Accent -->
+    <path d="M 120 400 L 170 250 L 200 280 L 230 250 L 280 400" fill="none" stroke="#ef4444" stroke-width="12" stroke-linecap="round"/>
+    <text x="200" y="385" font-family="system-ui, sans-serif" font-size="10" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="2">VIVEKANANDA GLOBAL UNIV</text>
+
+    <!-- Avatar Circle -->
+    <circle cx="200" cy="160" r="90" fill="#334155" stroke="#60a5fa" stroke-width="4" filter="url(#shadow)"/>
+    
+    <!-- Silhouette / Face Illustration -->
+    <circle cx="200" cy="135" r="45" fill="#f8fafc"/>
+    <path d="M 135 240 C 135 190, 265 190, 265 240 Z" fill="#93c5fd"/>
+    <text x="200" y="152" font-family="system-ui, sans-serif" font-size="36" font-weight="bold" fill="#1e293b" text-anchor="middle">RG</text>
+    
+    <!-- VGU Student Uniform Collar -->
+    <polygon points="170,225 200,245 185,250" fill="#2563eb"/>
+    <polygon points="230,225 200,245 215,250" fill="#2563eb"/>
+
+    <!-- Bottom Badge -->
+    <rect x="30" y="300" width="340" height="60" rx="16" fill="#090d16" fill-opacity="0.85" stroke="#3b82f6" stroke-width="1.5" filter="url(#shadow)"/>
+    
+    <text x="200" y="326" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">Roshan Kumar Gupta</text>
+    <text x="200" y="348" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#38bdf8" text-anchor="middle">B.Tech CSE 2nd Year • CGPA: 9.60</text>
+  </svg>
